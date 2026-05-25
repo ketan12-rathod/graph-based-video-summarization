@@ -1,5 +1,13 @@
 venv/
-data/
-*.h5
-*.npy
 __pycache__/
+*.pyc
+data/raw/
+data/processed/frames/
+data/processed/h5/
+*.h5
+*.mp4
+*.avi
+*.pth
+*.pt
+checkpoints/
+outputs/
